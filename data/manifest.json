@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-11-28T16:51:33+00:00",
+ "generated_at": "2026-11-28T20:56:42+00:00",
  "leagues": {
   "l_0275VP": {
    "errors": [],
@@ -9,15 +9,15 @@
   },
   "l_0ALvwF": {
    "errors": [],
-   "matches": 2023,
+   "matches": 2024,
    "name": "Serie A",
-   "with_stats": 867
+   "with_stats": 868
   },
   "l_0ErfuF": {
    "errors": [],
-   "matches": 2030,
+   "matches": 2032,
    "name": "LaLiga",
-   "with_stats": 875
+   "with_stats": 877
   },
   "l_0F4I4F": {
    "errors": [],
@@ -27,9 +27,9 @@
   },
   "l_0Lpz1f": {
    "errors": [],
-   "matches": 1027,
+   "matches": 1031,
    "name": "Saudi Pro League",
-   "with_stats": 720
+   "with_stats": 724
   },
   "l_0S1uaf": {
    "errors": [],
@@ -75,7 +75,7 @@
   },
   "l_0uqFK8": {
    "errors": [],
-   "matches": 1376,
+   "matches": 1378,
    "name": "Eliteserien",
    "with_stats": 0
   },
@@ -99,19 +99,19 @@
   },
   "l_1Isor4": {
    "errors": [],
-   "matches": 1625,
+   "matches": 1626,
    "name": "Bundesliga",
-   "with_stats": 707
+   "with_stats": 708
   },
   "l_1Kknkl": {
    "errors": [],
-   "matches": 257,
+   "matches": 258,
    "name": "Premier Soccer League",
    "with_stats": 0
   },
   "l_1LMdEO": {
    "errors": [],
-   "matches": 1222,
+   "matches": 1227,
    "name": "Premiership",
    "with_stats": 0
   },
@@ -165,9 +165,9 @@
   },
   "l_1qpFVw": {
    "errors": [],
-   "matches": 655,
+   "matches": 656,
    "name": "Indian Super League",
-   "with_stats": 284
+   "with_stats": 285
   },
   "l_1rPvVD": {
    "errors": [],
@@ -237,9 +237,9 @@
   },
   "l_2xBPKk": {
    "errors": [],
-   "matches": 705,
+   "matches": 708,
    "name": "Super Liga",
-   "with_stats": 674
+   "with_stats": 677
   },
   "l_38d9HA": {
    "errors": [],
@@ -261,9 +261,9 @@
   },
   "l_3FJFUl": {
    "errors": [],
-   "matches": 1779,
+   "matches": 1780,
    "name": "Ligue 1",
-   "with_stats": 705
+   "with_stats": 706
   },
   "l_3Kf7Ni": {
    "errors": [],
@@ -333,15 +333,15 @@
   },
   "l_3wr44B": {
    "errors": [],
-   "matches": 327,
+   "matches": 328,
    "name": "Qatar Stars League",
    "with_stats": 0
   },
   "l_3xwVF2": {
    "errors": [],
-   "matches": 313,
+   "matches": 316,
    "name": "Super League 1",
-   "with_stats": 313
+   "with_stats": 316
   },
   "l_3yVUAO": {
    "errors": [],
@@ -435,9 +435,9 @@
   },
   "l_4WFCIZ": {
    "errors": [],
-   "matches": 2011,
+   "matches": 2014,
    "name": "Premier League",
-   "with_stats": 851
+   "with_stats": 854
   },
   "l_4auCPk": {
    "errors": [],
@@ -447,9 +447,9 @@
   },
   "l_4d6Bwl": {
    "errors": [],
-   "matches": 1128,
+   "matches": 1130,
    "name": "Super League",
-   "with_stats": 516
+   "with_stats": 518
   },
   "l_4dzm4e": {
    "errors": [],
