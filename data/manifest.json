@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-11-29T01:00:41+00:00",
+ "generated_at": "2026-11-29T05:26:29+00:00",
  "leagues": {
   "l_0275VP": {
    "errors": [],
@@ -57,9 +57,9 @@
   },
   "l_0eg6C9": {
    "errors": [],
-   "matches": 3058,
+   "matches": 3064,
    "name": "MLS",
-   "with_stats": 1214
+   "with_stats": 1220
   },
   "l_0jy5yE": {
    "errors": [],
@@ -315,9 +315,9 @@
   },
   "l_3qUkB8": {
    "errors": [],
-   "matches": 1143,
+   "matches": 1144,
    "name": "Serie B",
-   "with_stats": 946
+   "with_stats": 947
   },
   "l_3uNwVX": {
    "errors": [],
@@ -357,9 +357,9 @@
   },
   "l_45VZuL": {
    "errors": [],
-   "matches": 1770,
+   "matches": 1772,
    "name": "Liga Profesional",
-   "with_stats": 1250
+   "with_stats": 1252
   },
   "l_45xKXM": {
    "errors": [],
