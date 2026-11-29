@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-11-29T21:28:03+00:00",
+ "generated_at": "2026-11-29T22:41:16+00:00",
  "leagues": {
   "l_0275VP": {
    "errors": [],
@@ -9,15 +9,15 @@
   },
   "l_0ALvwF": {
    "errors": [],
-   "matches": 2028,
+   "matches": 2029,
    "name": "Serie A",
-   "with_stats": 872
+   "with_stats": 873
   },
   "l_0ErfuF": {
    "errors": [],
-   "matches": 2036,
+   "matches": 2037,
    "name": "LaLiga",
-   "with_stats": 881
+   "with_stats": 882
   },
   "l_0F4I4F": {
    "errors": [],
@@ -171,7 +171,7 @@
   },
   "l_1rPvVD": {
    "errors": [],
-   "matches": 475,
+   "matches": 480,
    "name": "1. Division",
    "with_stats": 0
   },
@@ -201,7 +201,7 @@
   },
   "l_2ApGa4": {
    "errors": [],
-   "matches": 1728,
+   "matches": 1738,
    "name": "J. League",
    "with_stats": 0
   },
@@ -249,7 +249,7 @@
   },
   "l_3CB6qX": {
    "errors": [],
-   "matches": 688,
+   "matches": 690,
    "name": "Saudi First Division",
    "with_stats": 0
   },
@@ -261,9 +261,9 @@
   },
   "l_3FJFUl": {
    "errors": [],
-   "matches": 1786,
+   "matches": 1787,
    "name": "Ligue 1",
-   "with_stats": 712
+   "with_stats": 713
   },
   "l_3Kf7Ni": {
    "errors": [],
@@ -321,7 +321,7 @@
   },
   "l_3uNwVX": {
    "errors": [],
-   "matches": 945,
+   "matches": 946,
    "name": "Liga 1",
    "with_stats": 0
   },
