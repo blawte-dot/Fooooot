@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-11-30T06:51:17+00:00",
+ "generated_at": "2026-11-30T12:14:48+00:00",
  "leagues": {
   "l_0275VP": {
    "errors": [],
@@ -207,9 +207,9 @@
   },
   "l_2EKrnc": {
    "errors": [],
-   "matches": 1122,
+   "matches": 1123,
    "name": "K League 1",
-   "with_stats": 511
+   "with_stats": 512
   },
   "l_2L6d1F": {
    "errors": [],
@@ -327,9 +327,9 @@
   },
   "l_3v84VE": {
    "errors": [],
-   "matches": 1141,
+   "matches": 1143,
    "name": "Liga MX",
-   "with_stats": 596
+   "with_stats": 598
   },
   "l_3wr44B": {
    "errors": [],
