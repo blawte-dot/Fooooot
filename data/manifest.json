@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-11-30T20:27:33+00:00",
+ "generated_at": "2026-12-01T01:33:18+00:00",
  "leagues": {
   "l_0275VP": {
    "errors": [],
@@ -9,19 +9,19 @@
   },
   "l_0ALvwF": {
    "errors": [],
-   "matches": 2030,
+   "matches": 2031,
    "name": "Serie A",
-   "with_stats": 874
+   "with_stats": 875
   },
   "l_0ErfuF": {
    "errors": [],
-   "matches": 2037,
+   "matches": 2038,
    "name": "LaLiga",
-   "with_stats": 882
+   "with_stats": 883
   },
   "l_0F4I4F": {
    "errors": [],
-   "matches": 672,
+   "matches": 679,
    "name": "1. Liga",
    "with_stats": 0
   },
@@ -87,7 +87,7 @@
   },
   "l_1BFfna": {
    "errors": [],
-   "matches": 921,
+   "matches": 929,
    "name": "1. Lig",
    "with_stats": 0
   },
@@ -129,7 +129,7 @@
   },
   "l_1W6idJ": {
    "errors": [],
-   "matches": 2416,
+   "matches": 2428,
    "name": "League Two",
    "with_stats": 0
   },
@@ -147,9 +147,9 @@
   },
   "l_1dmt9H": {
    "errors": [],
-   "matches": 853,
+   "matches": 854,
    "name": "Serie A",
-   "with_stats": 716
+   "with_stats": 717
   },
   "l_1eJSA7": {
    "errors": [],
@@ -165,9 +165,9 @@
   },
   "l_1qpFVw": {
    "errors": [],
-   "matches": 658,
+   "matches": 659,
    "name": "Indian Super League",
-   "with_stats": 287
+   "with_stats": 288
   },
   "l_1rPvVD": {
    "errors": [],
@@ -189,7 +189,7 @@
   },
   "l_214sqK": {
    "errors": [],
-   "matches": 441,
+   "matches": 448,
    "name": "Ekstraklasa",
    "with_stats": 0
   },
@@ -213,7 +213,7 @@
   },
   "l_2L6d1F": {
    "errors": [],
-   "matches": 1705,
+   "matches": 1713,
    "name": "First Division A",
    "with_stats": 0
   },
@@ -231,15 +231,15 @@
   },
   "l_2tFk9k": {
    "errors": [],
-   "matches": 430,
+   "matches": 434,
    "name": "HNL",
    "with_stats": 0
   },
   "l_2xBPKk": {
    "errors": [],
-   "matches": 710,
+   "matches": 711,
    "name": "Super Liga",
-   "with_stats": 679
+   "with_stats": 680
   },
   "l_38d9HA": {
    "errors": [],
@@ -375,19 +375,19 @@
   },
   "l_47077Y": {
    "errors": [],
-   "matches": 901,
+   "matches": 910,
    "name": "3. Liga",
    "with_stats": 0
   },
   "l_49KZaB": {
    "errors": [],
-   "matches": 923,
+   "matches": 924,
    "name": "Eerste Divisie",
    "with_stats": 0
   },
   "l_49Zmno": {
    "errors": [],
-   "matches": 1054,
+   "matches": 1059,
    "name": "Superligaen",
    "with_stats": 0
   },
@@ -399,7 +399,7 @@
   },
   "l_4FPF2L": {
    "errors": [],
-   "matches": 514,
+   "matches": 519,
    "name": "Division Profesional",
    "with_stats": 0
   },
@@ -441,7 +441,7 @@
   },
   "l_4auCPk": {
    "errors": [],
-   "matches": 433,
+   "matches": 435,
    "name": "Challenge League",
    "with_stats": 0
   },
