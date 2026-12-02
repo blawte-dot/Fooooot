@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-02T12:51:30+00:00",
+ "generated_at": "2026-12-02T22:28:15+00:00",
  "leagues": {
   "l_0275VP": {
    "errors": [],
@@ -15,9 +15,9 @@
   },
   "l_0ErfuF": {
    "errors": [],
-   "matches": 2038,
+   "matches": 2039,
    "name": "LaLiga",
-   "with_stats": 883
+   "with_stats": 884
   },
   "l_0F4I4F": {
    "errors": [],
@@ -435,9 +435,9 @@
   },
   "l_4WFCIZ": {
    "errors": [],
-   "matches": 2021,
+   "matches": 2025,
    "name": "Premier League",
-   "with_stats": 861
+   "with_stats": 865
   },
   "l_4auCPk": {
    "errors": [],
