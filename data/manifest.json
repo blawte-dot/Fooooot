@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-03T15:30:19+00:00",
+ "generated_at": "2026-12-03T18:06:42+00:00",
  "leagues": {
   "l_0275VP": {
    "errors": [],
@@ -27,9 +27,9 @@
   },
   "l_0Lpz1f": {
    "errors": [],
-   "matches": 1031,
+   "matches": 1033,
    "name": "Saudi Pro League",
-   "with_stats": 724
+   "with_stats": 726
   },
   "l_0S1uaf": {
    "errors": [],
@@ -333,7 +333,7 @@
   },
   "l_3wr44B": {
    "errors": [],
-   "matches": 330,
+   "matches": 332,
    "name": "Qatar Stars League",
    "with_stats": 0
   },
