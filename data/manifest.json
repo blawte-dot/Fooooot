@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-03T18:06:42+00:00",
+ "generated_at": "2026-12-03T22:08:23+00:00",
  "leagues": {
   "l_0275VP": {
    "errors": [],
@@ -81,7 +81,7 @@
   },
   "l_16Sq13": {
    "errors": [],
-   "matches": 557,
+   "matches": 564,
    "name": "Ligat ha'Al",
    "with_stats": 0
   },
@@ -435,9 +435,9 @@
   },
   "l_4WFCIZ": {
    "errors": [],
-   "matches": 2029,
+   "matches": 2030,
    "name": "Premier League",
-   "with_stats": 869
+   "with_stats": 870
   },
   "l_4auCPk": {
    "errors": [],
