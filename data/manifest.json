@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-02T22:28:15+00:00",
+ "generated_at": "2026-12-03T02:32:16+00:00",
  "leagues": {
   "l_0275VP": {
    "errors": [],
@@ -15,9 +15,9 @@
   },
   "l_0ErfuF": {
    "errors": [],
-   "matches": 2039,
+   "matches": 2040,
    "name": "LaLiga",
-   "with_stats": 884
+   "with_stats": 885
   },
   "l_0F4I4F": {
    "errors": [],
@@ -93,9 +93,9 @@
   },
   "l_1D8Xrl": {
    "errors": [],
-   "matches": 1466,
+   "matches": 1469,
    "name": "Serie A",
-   "with_stats": 880
+   "with_stats": 883
   },
   "l_1Isor4": {
    "errors": [],
@@ -249,7 +249,7 @@
   },
   "l_3CB6qX": {
    "errors": [],
-   "matches": 690,
+   "matches": 697,
    "name": "Saudi First Division",
    "with_stats": 0
   },
@@ -435,9 +435,9 @@
   },
   "l_4WFCIZ": {
    "errors": [],
-   "matches": 2025,
+   "matches": 2029,
    "name": "Premier League",
-   "with_stats": 865
+   "with_stats": 869
   },
   "l_4auCPk": {
    "errors": [],
