@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-04T10:17:51+00:00",
+ "generated_at": "2026-12-04T14:23:39+00:00",
  "leagues": {
   "l_0275VP": {
    "errors": [],
@@ -165,9 +165,9 @@
   },
   "l_1qpFVw": {
    "errors": [],
-   "matches": 659,
+   "matches": 660,
    "name": "Indian Super League",
-   "with_stats": 288
+   "with_stats": 289
   },
   "l_1rPvVD": {
    "errors": [],
@@ -201,7 +201,7 @@
   },
   "l_2ApGa4": {
    "errors": [],
-   "matches": 1738,
+   "matches": 1739,
    "name": "J. League",
    "with_stats": 0
   },
@@ -291,7 +291,7 @@
   },
   "l_3hW1NO": {
    "errors": [],
-   "matches": 315,
+   "matches": 316,
    "name": "Thai League 1",
    "with_stats": 0
   },
