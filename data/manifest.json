@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-04T14:23:39+00:00",
+ "generated_at": "2026-12-04T18:31:19+00:00",
  "leagues": {
   "l_0275VP": {
    "errors": [],
@@ -27,9 +27,9 @@
   },
   "l_0Lpz1f": {
    "errors": [],
-   "matches": 1033,
+   "matches": 1037,
    "name": "Saudi Pro League",
-   "with_stats": 726
+   "with_stats": 730
   },
   "l_0S1uaf": {
    "errors": [],
@@ -39,9 +39,9 @@
   },
   "l_0aEfof": {
    "errors": [],
-   "matches": 422,
+   "matches": 425,
    "name": "Pro League",
-   "with_stats": 422
+   "with_stats": 425
   },
   "l_0ahLw8": {
    "errors": [],
@@ -333,7 +333,7 @@
   },
   "l_3wr44B": {
    "errors": [],
-   "matches": 332,
+   "matches": 334,
    "name": "Qatar Stars League",
    "with_stats": 0
   },
