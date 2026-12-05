@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-05T07:37:18+00:00",
+ "generated_at": "2026-12-05T11:38:44+00:00",
  "leagues": {
   "l_0275VP": {
    "errors": [],
@@ -195,9 +195,9 @@
   },
   "l_271pqa": {
    "errors": [],
-   "matches": 785,
+   "matches": 786,
    "name": "K League 2",
-   "with_stats": 628
+   "with_stats": 629
   },
   "l_2ApGa4": {
    "errors": [],
@@ -411,9 +411,9 @@
   },
   "l_4MPd7x": {
    "errors": [],
-   "matches": 864,
+   "matches": 865,
    "name": "A-League",
-   "with_stats": 369
+   "with_stats": 370
   },
   "l_4MU9Yh": {
    "errors": [],
