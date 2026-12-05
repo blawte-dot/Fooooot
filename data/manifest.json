@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-05T11:38:44+00:00",
+ "generated_at": "2026-12-05T15:49:36+00:00",
  "leagues": {
   "l_0275VP": {
    "errors": [],
@@ -15,9 +15,9 @@
   },
   "l_0ErfuF": {
    "errors": [],
-   "matches": 2041,
+   "matches": 2042,
    "name": "LaLiga",
-   "with_stats": 886
+   "with_stats": 887
   },
   "l_0F4I4F": {
    "errors": [],
@@ -87,7 +87,7 @@
   },
   "l_1BFfna": {
    "errors": [],
-   "matches": 929,
+   "matches": 930,
    "name": "1. Lig",
    "with_stats": 0
   },
@@ -105,7 +105,7 @@
   },
   "l_1Kknkl": {
    "errors": [],
-   "matches": 261,
+   "matches": 263,
    "name": "Premier Soccer League",
    "with_stats": 0
   },
@@ -165,9 +165,9 @@
   },
   "l_1qpFVw": {
    "errors": [],
-   "matches": 660,
+   "matches": 662,
    "name": "Indian Super League",
-   "with_stats": 289
+   "with_stats": 291
   },
   "l_1rPvVD": {
    "errors": [],
@@ -291,7 +291,7 @@
   },
   "l_3hW1NO": {
    "errors": [],
-   "matches": 316,
+   "matches": 319,
    "name": "Thai League 1",
    "with_stats": 0
   },
@@ -303,9 +303,9 @@
   },
   "l_3kyHLd": {
    "errors": [],
-   "matches": 638,
+   "matches": 639,
    "name": "LaLiga2",
-   "with_stats": 638
+   "with_stats": 639
   },
   "l_3qNjzC": {
    "errors": [],
@@ -333,7 +333,7 @@
   },
   "l_3wr44B": {
    "errors": [],
-   "matches": 334,
+   "matches": 335,
    "name": "Qatar Stars League",
    "with_stats": 0
   },
@@ -435,9 +435,9 @@
   },
   "l_4WFCIZ": {
    "errors": [],
-   "matches": 2030,
+   "matches": 2031,
    "name": "Premier League",
-   "with_stats": 870
+   "with_stats": 871
   },
   "l_4auCPk": {
    "errors": [],
