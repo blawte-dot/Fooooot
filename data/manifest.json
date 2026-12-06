@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-06T05:48:07+00:00",
+ "generated_at": "2026-12-06T13:21:11+00:00",
  "leagues": {
   "l_0275VP": {
    "errors": [],
@@ -45,7 +45,7 @@
   },
   "l_0ahLw8": {
    "errors": [],
-   "matches": 2433,
+   "matches": 2434,
    "name": "League One",
    "with_stats": 0
   },
@@ -177,7 +177,7 @@
   },
   "l_1xXulJ": {
    "errors": [],
-   "matches": 1294,
+   "matches": 1296,
    "name": "Primera A",
    "with_stats": 0
   },
@@ -291,7 +291,7 @@
   },
   "l_3hW1NO": {
    "errors": [],
-   "matches": 319,
+   "matches": 320,
    "name": "Thai League 1",
    "with_stats": 0
   },
@@ -411,9 +411,9 @@
   },
   "l_4MPd7x": {
    "errors": [],
-   "matches": 865,
+   "matches": 867,
    "name": "A-League",
-   "with_stats": 370
+   "with_stats": 372
   },
   "l_4MU9Yh": {
    "errors": [],
