@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-06T13:21:11+00:00",
+ "generated_at": "2026-12-06T17:33:36+00:00",
  "leagues": {
   "l_0275VP": {
    "errors": [],
@@ -9,15 +9,15 @@
   },
   "l_0ALvwF": {
    "errors": [],
-   "matches": 2035,
+   "matches": 2037,
    "name": "Serie A",
-   "with_stats": 879
+   "with_stats": 881
   },
   "l_0ErfuF": {
    "errors": [],
-   "matches": 2045,
+   "matches": 2047,
    "name": "LaLiga",
-   "with_stats": 890
+   "with_stats": 892
   },
   "l_0F4I4F": {
    "errors": [],
@@ -99,13 +99,13 @@
   },
   "l_1Isor4": {
    "errors": [],
-   "matches": 1636,
+   "matches": 1637,
    "name": "Bundesliga",
-   "with_stats": 718
+   "with_stats": 719
   },
   "l_1Kknkl": {
    "errors": [],
-   "matches": 265,
+   "matches": 266,
    "name": "Premier Soccer League",
    "with_stats": 0
   },
@@ -165,9 +165,9 @@
   },
   "l_1qpFVw": {
    "errors": [],
-   "matches": 662,
+   "matches": 665,
    "name": "Indian Super League",
-   "with_stats": 291
+   "with_stats": 294
   },
   "l_1rPvVD": {
    "errors": [],
@@ -237,9 +237,9 @@
   },
   "l_2xBPKk": {
    "errors": [],
-   "matches": 712,
+   "matches": 714,
    "name": "Super Liga",
-   "with_stats": 681
+   "with_stats": 683
   },
   "l_38d9HA": {
    "errors": [],
@@ -249,7 +249,7 @@
   },
   "l_3CB6qX": {
    "errors": [],
-   "matches": 697,
+   "matches": 700,
    "name": "Saudi First Division",
    "with_stats": 0
   },
@@ -261,9 +261,9 @@
   },
   "l_3FJFUl": {
    "errors": [],
-   "matches": 1793,
+   "matches": 1794,
    "name": "Ligue 1",
-   "with_stats": 719
+   "with_stats": 720
   },
   "l_3Kf7Ni": {
    "errors": [],
@@ -291,7 +291,7 @@
   },
   "l_3hW1NO": {
    "errors": [],
-   "matches": 320,
+   "matches": 322,
    "name": "Thai League 1",
    "with_stats": 0
   },
@@ -303,9 +303,9 @@
   },
   "l_3kyHLd": {
    "errors": [],
-   "matches": 639,
+   "matches": 644,
    "name": "LaLiga2",
-   "with_stats": 639
+   "with_stats": 644
   },
   "l_3qNjzC": {
    "errors": [],
@@ -339,9 +339,9 @@
   },
   "l_3xwVF2": {
    "errors": [],
-   "matches": 320,
+   "matches": 323,
    "name": "Super League 1",
-   "with_stats": 320
+   "with_stats": 323
   },
   "l_3yVUAO": {
    "errors": [],
@@ -435,9 +435,9 @@
   },
   "l_4WFCIZ": {
    "errors": [],
-   "matches": 2037,
+   "matches": 2039,
    "name": "Premier League",
-   "with_stats": 877
+   "with_stats": 879
   },
   "l_4auCPk": {
    "errors": [],
