@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-07T07:13:30+00:00",
+ "generated_at": "2026-12-07T16:06:00+00:00",
  "leagues": {
   "l_0275VP": {
    "errors": [],
@@ -27,9 +27,9 @@
   },
   "l_0Lpz1f": {
    "errors": [],
-   "matches": 1040,
+   "matches": 1041,
    "name": "Saudi Pro League",
-   "with_stats": 733
+   "with_stats": 734
   },
   "l_0S1uaf": {
    "errors": [],
@@ -201,7 +201,7 @@
   },
   "l_2ApGa4": {
    "errors": [],
-   "matches": 1739,
+   "matches": 1748,
    "name": "J. League",
    "with_stats": 0
   },
@@ -291,7 +291,7 @@
   },
   "l_3hW1NO": {
    "errors": [],
-   "matches": 322,
+   "matches": 323,
    "name": "Thai League 1",
    "with_stats": 0
   },
