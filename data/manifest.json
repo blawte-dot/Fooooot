@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-06T22:48:08+00:00",
+ "generated_at": "2026-12-07T03:03:38+00:00",
  "leagues": {
   "l_0275VP": {
    "errors": [],
@@ -21,7 +21,7 @@
   },
   "l_0F4I4F": {
    "errors": [],
-   "matches": 680,
+   "matches": 688,
    "name": "1. Liga",
    "with_stats": 0
   },
@@ -63,9 +63,9 @@
   },
   "l_0jy5yE": {
    "errors": [],
-   "matches": 536,
+   "matches": 540,
    "name": "Serie B",
-   "with_stats": 536
+   "with_stats": 540
   },
   "l_0kSJLz": {
    "errors": [],
@@ -129,7 +129,7 @@
   },
   "l_1W6idJ": {
    "errors": [],
-   "matches": 2439,
+   "matches": 2441,
    "name": "League Two",
    "with_stats": 0
   },
@@ -159,9 +159,9 @@
   },
   "l_1pQOHK": {
    "errors": [],
-   "matches": 365,
+   "matches": 367,
    "name": "Challenger Pro League",
-   "with_stats": 364
+   "with_stats": 366
   },
   "l_1qpFVw": {
    "errors": [],
@@ -231,7 +231,7 @@
   },
   "l_2tFk9k": {
    "errors": [],
-   "matches": 435,
+   "matches": 437,
    "name": "HNL",
    "with_stats": 0
   },
@@ -357,9 +357,9 @@
   },
   "l_45VZuL": {
    "errors": [],
-   "matches": 1774,
+   "matches": 1775,
    "name": "Liga Profesional",
-   "with_stats": 1254
+   "with_stats": 1255
   },
   "l_45xKXM": {
    "errors": [],
@@ -393,21 +393,21 @@
   },
   "l_4DWyTT": {
    "errors": [],
-   "matches": 3015,
+   "matches": 3016,
    "name": "Championship",
-   "with_stats": 1308
+   "with_stats": 1309
   },
   "l_4FPF2L": {
    "errors": [],
-   "matches": 521,
+   "matches": 525,
    "name": "Division Profesional",
    "with_stats": 0
   },
   "l_4H43wr": {
    "errors": [],
-   "matches": 1682,
+   "matches": 1685,
    "name": "Eredivisie",
-   "with_stats": 724
+   "with_stats": 727
   },
   "l_4MPd7x": {
    "errors": [],
@@ -423,9 +423,9 @@
   },
   "l_4QexZg": {
    "errors": [],
-   "matches": 1599,
+   "matches": 1603,
    "name": "Liga Portugal",
-   "with_stats": 706
+   "with_stats": 710
   },
   "l_4V6jPs": {
    "errors": [],
