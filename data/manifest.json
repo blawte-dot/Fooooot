@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-07T03:03:38+00:00",
+ "generated_at": "2026-12-07T07:13:30+00:00",
  "leagues": {
   "l_0275VP": {
    "errors": [],
@@ -57,9 +57,9 @@
   },
   "l_0eg6C9": {
    "errors": [],
-   "matches": 3069,
+   "matches": 3072,
    "name": "MLS",
-   "with_stats": 1225
+   "with_stats": 1228
   },
   "l_0jy5yE": {
    "errors": [],
@@ -327,9 +327,9 @@
   },
   "l_3v84VE": {
    "errors": [],
-   "matches": 1146,
+   "matches": 1147,
    "name": "Liga MX",
-   "with_stats": 601
+   "with_stats": 602
   },
   "l_3wr44B": {
    "errors": [],
@@ -453,7 +453,7 @@
   },
   "l_4dzm4e": {
    "errors": [],
-   "matches": 783,
+   "matches": 788,
    "name": "Primera Division",
    "with_stats": 0
   }
