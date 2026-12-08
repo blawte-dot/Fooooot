@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-08T19:03:45+00:00",
+ "generated_at": "2026-12-08T23:14:05+00:00",
  "leagues": {
   "l_0275VP": {
    "errors": [],
@@ -51,9 +51,9 @@
   },
   "l_0bfbkO": {
    "errors": [],
-   "matches": 843,
+   "matches": 852,
    "name": "Champions League",
-   "with_stats": 467
+   "with_stats": 476
   },
   "l_0eg6C9": {
    "errors": [],
@@ -105,7 +105,7 @@
   },
   "l_1Kknkl": {
    "errors": [],
-   "matches": 266,
+   "matches": 267,
    "name": "Premier Soccer League",
    "with_stats": 0
   },
@@ -387,15 +387,15 @@
   },
   "l_49Zmno": {
    "errors": [],
-   "matches": 1060,
+   "matches": 1065,
    "name": "Superligaen",
    "with_stats": 0
   },
   "l_4DWyTT": {
    "errors": [],
-   "matches": 3016,
+   "matches": 3024,
    "name": "Championship",
-   "with_stats": 1309
+   "with_stats": 1317
   },
   "l_4FPF2L": {
    "errors": [],
