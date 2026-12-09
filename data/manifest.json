@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-09T15:16:33+00:00",
+ "generated_at": "2026-12-09T19:24:30+00:00",
  "leagues": {
   "l_0275VP": {
    "errors": [],
@@ -249,7 +249,7 @@
   },
   "l_3CB6qX": {
    "errors": [],
-   "matches": 700,
+   "matches": 706,
    "name": "Saudi First Division",
    "with_stats": 0
   },
@@ -369,9 +369,9 @@
   },
   "l_46aZMC": {
    "errors": [],
-   "matches": 414,
+   "matches": 416,
    "name": "Premier League",
-   "with_stats": 414
+   "with_stats": 416
   },
   "l_47077Y": {
    "errors": [],
