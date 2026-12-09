@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-08T23:14:05+00:00",
+ "generated_at": "2026-12-09T03:38:13+00:00",
  "leagues": {
   "l_0275VP": {
    "errors": [],
@@ -309,7 +309,7 @@
   },
   "l_3qNjzC": {
    "errors": [],
-   "matches": 716,
+   "matches": 720,
    "name": "Liga de Primera",
    "with_stats": 0
   },
@@ -321,7 +321,7 @@
   },
   "l_3uNwVX": {
    "errors": [],
-   "matches": 947,
+   "matches": 948,
    "name": "Liga 1",
    "with_stats": 0
   },
