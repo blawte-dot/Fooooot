@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-10T15:04:14+00:00",
+ "generated_at": "2026-12-10T19:09:07+00:00",
  "leagues": {
   "l_0275VP": {
    "errors": [],
@@ -63,9 +63,9 @@
   },
   "l_0jy5yE": {
    "errors": [],
-   "matches": 545,
+   "matches": 550,
    "name": "Serie B",
-   "with_stats": 545
+   "with_stats": 550
   },
   "l_0kSJLz": {
    "errors": [],
@@ -165,9 +165,9 @@
   },
   "l_1qpFVw": {
    "errors": [],
-   "matches": 666,
+   "matches": 669,
    "name": "Indian Super League",
-   "with_stats": 295
+   "with_stats": 298
   },
   "l_1rPvVD": {
    "errors": [],
@@ -225,9 +225,9 @@
   },
   "l_2WZ2tt": {
    "errors": [],
-   "matches": 797,
+   "matches": 798,
    "name": "Conference League",
-   "with_stats": 373
+   "with_stats": 374
   },
   "l_2tFk9k": {
    "errors": [],
