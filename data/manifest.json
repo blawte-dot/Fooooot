@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-10T19:09:07+00:00",
+ "generated_at": "2026-12-10T19:36:55+00:00",
  "leagues": {
   "l_0275VP": {
    "errors": [],
@@ -369,9 +369,9 @@
   },
   "l_46aZMC": {
    "errors": [],
-   "matches": 416,
+   "matches": 420,
    "name": "Premier League",
-   "with_stats": 416
+   "with_stats": 420
   },
   "l_47077Y": {
    "errors": [],
