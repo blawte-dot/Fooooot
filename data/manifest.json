@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-10T23:51:43+00:00",
+ "generated_at": "2026-12-11T08:23:12+00:00",
  "leagues": {
   "l_0275VP": {
    "errors": [],
@@ -285,7 +285,7 @@
   },
   "l_3fglZv": {
    "errors": [],
-   "matches": 973,
+   "matches": 974,
    "name": "J3 League",
    "with_stats": 0
   },
@@ -327,9 +327,9 @@
   },
   "l_3v84VE": {
    "errors": [],
-   "matches": 1147,
+   "matches": 1148,
    "name": "Liga MX",
-   "with_stats": 602
+   "with_stats": 603
   },
   "l_3wr44B": {
    "errors": [],
@@ -381,7 +381,7 @@
   },
   "l_49KZaB": {
    "errors": [],
-   "matches": 937,
+   "matches": 938,
    "name": "Eerste Divisie",
    "with_stats": 0
   },
