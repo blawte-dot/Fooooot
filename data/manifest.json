@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-11T22:31:37+00:00",
+ "generated_at": "2026-12-12T02:44:25+00:00",
  "leagues": {
   "l_0275VP": {
    "errors": [],
@@ -147,9 +147,9 @@
   },
   "l_1dmt9H": {
    "errors": [],
-   "matches": 860,
+   "matches": 861,
    "name": "Serie A",
-   "with_stats": 723
+   "with_stats": 724
   },
   "l_1eJSA7": {
    "errors": [],
@@ -423,9 +423,9 @@
   },
   "l_4QexZg": {
    "errors": [],
-   "matches": 1604,
+   "matches": 1605,
    "name": "Liga Portugal",
-   "with_stats": 711
+   "with_stats": 712
   },
   "l_4V6jPs": {
    "errors": [],
