@@ -1,11 +1,11 @@
 {
- "generated_at": "2026-12-12T22:29:00+00:00",
+ "generated_at": "2026-12-13T00:02:17+00:00",
  "leagues": {
   "l_0275VP": {
    "errors": [],
-   "matches": 427,
+   "matches": 430,
    "name": "Ligue 2",
-   "with_stats": 427
+   "with_stats": 430
   },
   "l_0ALvwF": {
    "errors": [],
@@ -33,9 +33,9 @@
   },
   "l_0S1uaf": {
    "errors": [],
-   "matches": 1468,
+   "matches": 1471,
    "name": "Super Lig",
-   "with_stats": 766
+   "with_stats": 769
   },
   "l_0aEfof": {
    "errors": [],
@@ -81,7 +81,7 @@
   },
   "l_16Sq13": {
    "errors": [],
-   "matches": 571,
+   "matches": 576,
    "name": "Ligat ha'Al",
    "with_stats": 0
   },
@@ -123,7 +123,7 @@
   },
   "l_1TVRZW": {
    "errors": [],
-   "matches": 701,
+   "matches": 702,
    "name": "Primera Division",
    "with_stats": 0
   },
@@ -159,9 +159,9 @@
   },
   "l_1pQOHK": {
    "errors": [],
-   "matches": 369,
+   "matches": 372,
    "name": "Challenger Pro League",
-   "with_stats": 368
+   "with_stats": 371
   },
   "l_1qpFVw": {
    "errors": [],
@@ -297,15 +297,15 @@
   },
   "l_3hvsne": {
    "errors": [],
-   "matches": 1649,
+   "matches": 1653,
    "name": "2. Bundesliga",
-   "with_stats": 713
+   "with_stats": 717
   },
   "l_3kyHLd": {
    "errors": [],
-   "matches": 653,
+   "matches": 657,
    "name": "LaLiga2",
-   "with_stats": 653
+   "with_stats": 657
   },
   "l_3qNjzC": {
    "errors": [],
@@ -351,9 +351,9 @@
   },
   "l_3zsMpo": {
    "errors": [],
-   "matches": 1066,
+   "matches": 1068,
    "name": "Bundesliga",
-   "with_stats": 467
+   "with_stats": 469
   },
   "l_45VZuL": {
    "errors": [],
@@ -393,9 +393,9 @@
   },
   "l_4DWyTT": {
    "errors": [],
-   "matches": 3029,
+   "matches": 3039,
    "name": "Championship",
-   "with_stats": 1322
+   "with_stats": 1332
   },
   "l_4FPF2L": {
    "errors": [],
