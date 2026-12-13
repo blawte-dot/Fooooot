@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-13T17:26:24+00:00",
+ "generated_at": "2026-12-13T21:28:02+00:00",
  "leagues": {
   "l_0275VP": {
    "errors": [],
@@ -9,15 +9,15 @@
   },
   "l_0ALvwF": {
    "errors": [],
-   "matches": 2047,
+   "matches": 2048,
    "name": "Serie A",
-   "with_stats": 891
+   "with_stats": 892
   },
   "l_0ErfuF": {
    "errors": [],
-   "matches": 2057,
+   "matches": 2059,
    "name": "LaLiga",
-   "with_stats": 902
+   "with_stats": 904
   },
   "l_0F4I4F": {
    "errors": [],
@@ -39,9 +39,9 @@
   },
   "l_0aEfof": {
    "errors": [],
-   "matches": 431,
+   "matches": 435,
    "name": "Pro League",
-   "with_stats": 431
+   "with_stats": 435
   },
   "l_0ahLw8": {
    "errors": [],
@@ -63,9 +63,9 @@
   },
   "l_0jy5yE": {
    "errors": [],
-   "matches": 553,
+   "matches": 560,
    "name": "Serie B",
-   "with_stats": 553
+   "with_stats": 560
   },
   "l_0kSJLz": {
    "errors": [],
@@ -75,7 +75,7 @@
   },
   "l_0uqFK8": {
    "errors": [],
-   "matches": 1392,
+   "matches": 1400,
    "name": "Eliteserien",
    "with_stats": 0
   },
@@ -99,9 +99,9 @@
   },
   "l_1Isor4": {
    "errors": [],
-   "matches": 1645,
+   "matches": 1647,
    "name": "Bundesliga",
-   "with_stats": 727
+   "with_stats": 729
   },
   "l_1Kknkl": {
    "errors": [],
@@ -165,9 +165,9 @@
   },
   "l_1qpFVw": {
    "errors": [],
-   "matches": 670,
+   "matches": 672,
    "name": "Indian Super League",
-   "with_stats": 299
+   "with_stats": 301
   },
   "l_1rPvVD": {
    "errors": [],
@@ -261,9 +261,9 @@
   },
   "l_3FJFUl": {
    "errors": [],
-   "matches": 1803,
+   "matches": 1804,
    "name": "Ligue 1",
-   "with_stats": 729
+   "with_stats": 730
   },
   "l_3Kf7Ni": {
    "errors": [],
@@ -339,9 +339,9 @@
   },
   "l_3xwVF2": {
    "errors": [],
-   "matches": 328,
+   "matches": 332,
    "name": "Super League 1",
-   "with_stats": 328
+   "with_stats": 332
   },
   "l_3yVUAO": {
    "errors": [],
@@ -405,15 +405,15 @@
   },
   "l_4H43wr": {
    "errors": [],
-   "matches": 1686,
+   "matches": 1693,
    "name": "Eredivisie",
-   "with_stats": 728
+   "with_stats": 735
   },
   "l_4MPd7x": {
    "errors": [],
-   "matches": 872,
+   "matches": 873,
    "name": "A-League",
-   "with_stats": 377
+   "with_stats": 378
   },
   "l_4MU9Yh": {
    "errors": [],
@@ -435,13 +435,13 @@
   },
   "l_4WFCIZ": {
    "errors": [],
-   "matches": 2047,
+   "matches": 2049,
    "name": "Premier League",
-   "with_stats": 887
+   "with_stats": 889
   },
   "l_4auCPk": {
    "errors": [],
-   "matches": 444,
+   "matches": 445,
    "name": "Challenge League",
    "with_stats": 0
   },
