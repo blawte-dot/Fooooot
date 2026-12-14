@@ -1,23 +1,23 @@
 {
- "generated_at": "2026-12-14T18:46:43+00:00",
+ "generated_at": "2026-12-14T22:56:36+00:00",
  "leagues": {
   "l_0275VP": {
    "errors": [],
-   "matches": 430,
+   "matches": 431,
    "name": "Ligue 2",
-   "with_stats": 430
+   "with_stats": 431
   },
   "l_0ALvwF": {
    "errors": [],
-   "matches": 2049,
+   "matches": 2051,
    "name": "Serie A",
-   "with_stats": 893
+   "with_stats": 895
   },
   "l_0ErfuF": {
    "errors": [],
-   "matches": 2060,
+   "matches": 2061,
    "name": "LaLiga",
-   "with_stats": 905
+   "with_stats": 906
   },
   "l_0F4I4F": {
    "errors": [],
@@ -69,7 +69,7 @@
   },
   "l_0kSJLz": {
    "errors": [],
-   "matches": 777,
+   "matches": 783,
    "name": "Liga I",
    "with_stats": 0
   },
@@ -87,7 +87,7 @@
   },
   "l_1BFfna": {
    "errors": [],
-   "matches": 940,
+   "matches": 949,
    "name": "1. Lig",
    "with_stats": 0
   },
@@ -165,9 +165,9 @@
   },
   "l_1qpFVw": {
    "errors": [],
-   "matches": 672,
+   "matches": 673,
    "name": "Indian Super League",
-   "with_stats": 301
+   "with_stats": 302
   },
   "l_1rPvVD": {
    "errors": [],
@@ -189,7 +189,7 @@
   },
   "l_214sqK": {
    "errors": [],
-   "matches": 459,
+   "matches": 466,
    "name": "Ekstraklasa",
    "with_stats": 0
   },
@@ -213,7 +213,7 @@
   },
   "l_2L6d1F": {
    "errors": [],
-   "matches": 1714,
+   "matches": 1722,
    "name": "First Division A",
    "with_stats": 0
   },
@@ -339,9 +339,9 @@
   },
   "l_3xwVF2": {
    "errors": [],
-   "matches": 332,
+   "matches": 333,
    "name": "Super League 1",
-   "with_stats": 332
+   "with_stats": 333
   },
   "l_3yVUAO": {
    "errors": [],
@@ -375,7 +375,7 @@
   },
   "l_47077Y": {
    "errors": [],
-   "matches": 921,
+   "matches": 930,
    "name": "3. Liga",
    "with_stats": 0
   },
@@ -435,9 +435,9 @@
   },
   "l_4WFCIZ": {
    "errors": [],
-   "matches": 2049,
+   "matches": 2050,
    "name": "Premier League",
-   "with_stats": 889
+   "with_stats": 890
   },
   "l_4auCPk": {
    "errors": [],
