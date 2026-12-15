@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-15T09:19:14+00:00",
+ "generated_at": "2026-12-15T13:21:09+00:00",
  "leagues": {
   "l_0275VP": {
    "errors": [],
@@ -201,7 +201,7 @@
   },
   "l_2ApGa4": {
    "errors": [],
-   "matches": 1751,
+   "matches": 1758,
    "name": "J. League",
    "with_stats": 0
   },
@@ -411,9 +411,9 @@
   },
   "l_4MPd7x": {
    "errors": [],
-   "matches": 873,
+   "matches": 874,
    "name": "A-League",
-   "with_stats": 378
+   "with_stats": 379
   },
   "l_4MU9Yh": {
    "errors": [],
