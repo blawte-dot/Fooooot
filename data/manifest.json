@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-16T15:23:42+00:00",
+ "generated_at": "2026-12-16T19:31:21+00:00",
  "leagues": {
   "l_0275VP": {
    "errors": [],
@@ -27,9 +27,9 @@
   },
   "l_0Lpz1f": {
    "errors": [],
-   "matches": 1051,
+   "matches": 1055,
    "name": "Saudi Pro League",
-   "with_stats": 744
+   "with_stats": 748
   },
   "l_0S1uaf": {
    "errors": [],
@@ -105,7 +105,7 @@
   },
   "l_1Kknkl": {
    "errors": [],
-   "matches": 273,
+   "matches": 275,
    "name": "Premier Soccer League",
    "with_stats": 0
   },
@@ -339,9 +339,9 @@
   },
   "l_3xwVF2": {
    "errors": [],
-   "matches": 333,
+   "matches": 334,
    "name": "Super League 1",
-   "with_stats": 333
+   "with_stats": 334
   },
   "l_3yVUAO": {
    "errors": [],
