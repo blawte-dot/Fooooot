@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-15T21:54:24+00:00",
+ "generated_at": "2026-12-16T01:54:22+00:00",
  "leagues": {
   "l_0275VP": {
    "errors": [],
@@ -81,7 +81,7 @@
   },
   "l_16Sq13": {
    "errors": [],
-   "matches": 576,
+   "matches": 578,
    "name": "Ligat ha'Al",
    "with_stats": 0
   },
@@ -129,7 +129,7 @@
   },
   "l_1W6idJ": {
    "errors": [],
-   "matches": 2453,
+   "matches": 2454,
    "name": "League Two",
    "with_stats": 0
   },
@@ -249,7 +249,7 @@
   },
   "l_3CB6qX": {
    "errors": [],
-   "matches": 709,
+   "matches": 713,
    "name": "Saudi First Division",
    "with_stats": 0
   },
