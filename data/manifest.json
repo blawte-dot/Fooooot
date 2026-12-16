@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-16T19:31:21+00:00",
+ "generated_at": "2026-12-16T23:06:01+00:00",
  "leagues": {
   "l_0275VP": {
    "errors": [],
@@ -159,9 +159,9 @@
   },
   "l_1pQOHK": {
    "errors": [],
-   "matches": 374,
+   "matches": 375,
    "name": "Challenger Pro League",
-   "with_stats": 373
+   "with_stats": 374
   },
   "l_1qpFVw": {
    "errors": [],
@@ -369,9 +369,9 @@
   },
   "l_46aZMC": {
    "errors": [],
-   "matches": 429,
+   "matches": 432,
    "name": "Premier League",
-   "with_stats": 429
+   "with_stats": 432
   },
   "l_47077Y": {
    "errors": [],
