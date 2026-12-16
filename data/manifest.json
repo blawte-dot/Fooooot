@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-16T12:03:57+00:00",
+ "generated_at": "2026-12-16T15:23:42+00:00",
  "leagues": {
   "l_0275VP": {
    "errors": [],
@@ -165,9 +165,9 @@
   },
   "l_1qpFVw": {
    "errors": [],
-   "matches": 673,
+   "matches": 674,
    "name": "Indian Super League",
-   "with_stats": 302
+   "with_stats": 303
   },
   "l_1rPvVD": {
    "errors": [],
@@ -453,7 +453,7 @@
   },
   "l_4dzm4e": {
    "errors": [],
-   "matches": 797,
+   "matches": 799,
    "name": "Primera Division",
    "with_stats": 0
   }
