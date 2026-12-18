@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-18T19:04:49+00:00",
+ "generated_at": "2026-12-18T20:33:47+00:00",
  "leagues": {
   "l_0275VP": {
    "errors": [],
@@ -9,9 +9,9 @@
   },
   "l_0ALvwF": {
    "errors": [],
-   "matches": 2051,
+   "matches": 2052,
    "name": "Serie A",
-   "with_stats": 895
+   "with_stats": 896
   },
   "l_0ErfuF": {
    "errors": [],
@@ -297,9 +297,9 @@
   },
   "l_3hvsne": {
    "errors": [],
-   "matches": 1656,
+   "matches": 1658,
    "name": "2. Bundesliga",
-   "with_stats": 720
+   "with_stats": 722
   },
   "l_3kyHLd": {
    "errors": [],
@@ -375,7 +375,7 @@
   },
   "l_47077Y": {
    "errors": [],
-   "matches": 930,
+   "matches": 931,
    "name": "3. Liga",
    "with_stats": 0
   },
@@ -441,7 +441,7 @@
   },
   "l_4auCPk": {
    "errors": [],
-   "matches": 445,
+   "matches": 448,
    "name": "Challenge League",
    "with_stats": 0
   },
