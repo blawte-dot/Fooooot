@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-17T20:35:48+00:00",
+ "generated_at": "2026-12-18T00:44:16+00:00",
  "leagues": {
   "l_0275VP": {
    "errors": [],
@@ -87,7 +87,7 @@
   },
   "l_1BFfna": {
    "errors": [],
-   "matches": 949,
+   "matches": 950,
    "name": "1. Lig",
    "with_stats": 0
   },
@@ -189,7 +189,7 @@
   },
   "l_214sqK": {
    "errors": [],
-   "matches": 466,
+   "matches": 468,
    "name": "Ekstraklasa",
    "with_stats": 0
   },
@@ -225,9 +225,9 @@
   },
   "l_2WZ2tt": {
    "errors": [],
-   "matches": 815,
+   "matches": 833,
    "name": "Conference League",
-   "with_stats": 391
+   "with_stats": 409
   },
   "l_2tFk9k": {
    "errors": [],
