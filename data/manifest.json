@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-18T13:30:48+00:00",
+ "generated_at": "2026-12-18T19:04:49+00:00",
  "leagues": {
   "l_0275VP": {
    "errors": [],
@@ -33,9 +33,9 @@
   },
   "l_0S1uaf": {
    "errors": [],
-   "matches": 1476,
+   "matches": 1478,
    "name": "Super Lig",
-   "with_stats": 774
+   "with_stats": 776
   },
   "l_0aEfof": {
    "errors": [],
@@ -69,7 +69,7 @@
   },
   "l_0kSJLz": {
    "errors": [],
-   "matches": 783,
+   "matches": 784,
    "name": "Liga I",
    "with_stats": 0
   },
