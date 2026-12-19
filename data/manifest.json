@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-18T20:33:47+00:00",
+ "generated_at": "2026-12-19T00:46:17+00:00",
  "leagues": {
   "l_0275VP": {
    "errors": [],
@@ -9,9 +9,9 @@
   },
   "l_0ALvwF": {
    "errors": [],
-   "matches": 2052,
+   "matches": 2053,
    "name": "Serie A",
-   "with_stats": 896
+   "with_stats": 897
   },
   "l_0ErfuF": {
    "errors": [],
@@ -27,9 +27,9 @@
   },
   "l_0Lpz1f": {
    "errors": [],
-   "matches": 1057,
+   "matches": 1059,
    "name": "Saudi Pro League",
-   "with_stats": 750
+   "with_stats": 752
   },
   "l_0S1uaf": {
    "errors": [],
@@ -63,9 +63,9 @@
   },
   "l_0jy5yE": {
    "errors": [],
-   "matches": 560,
+   "matches": 561,
    "name": "Serie B",
-   "with_stats": 560
+   "with_stats": 561
   },
   "l_0kSJLz": {
    "errors": [],
@@ -99,9 +99,9 @@
   },
   "l_1Isor4": {
    "errors": [],
-   "matches": 1647,
+   "matches": 1648,
    "name": "Bundesliga",
-   "with_stats": 729
+   "with_stats": 730
   },
   "l_1Kknkl": {
    "errors": [],
@@ -159,9 +159,9 @@
   },
   "l_1pQOHK": {
    "errors": [],
-   "matches": 375,
+   "matches": 377,
    "name": "Challenger Pro League",
-   "with_stats": 374
+   "with_stats": 376
   },
   "l_1qpFVw": {
    "errors": [],
@@ -177,7 +177,7 @@
   },
   "l_1xXulJ": {
    "errors": [],
-   "matches": 1303,
+   "matches": 1304,
    "name": "Primera A",
    "with_stats": 0
   },
@@ -213,7 +213,7 @@
   },
   "l_2L6d1F": {
    "errors": [],
-   "matches": 1722,
+   "matches": 1723,
    "name": "First Division A",
    "with_stats": 0
   },
@@ -393,9 +393,9 @@
   },
   "l_4DWyTT": {
    "errors": [],
-   "matches": 3040,
+   "matches": 3041,
    "name": "Championship",
-   "with_stats": 1333
+   "with_stats": 1334
   },
   "l_4FPF2L": {
    "errors": [],
@@ -405,9 +405,9 @@
   },
   "l_4H43wr": {
    "errors": [],
-   "matches": 1693,
+   "matches": 1694,
    "name": "Eredivisie",
-   "with_stats": 735
+   "with_stats": 736
   },
   "l_4MPd7x": {
    "errors": [],
@@ -441,7 +441,7 @@
   },
   "l_4auCPk": {
    "errors": [],
-   "matches": 448,
+   "matches": 449,
    "name": "Challenge League",
    "with_stats": 0
   },
