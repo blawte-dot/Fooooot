@@ -1,23 +1,23 @@
 {
- "generated_at": "2026-12-19T14:07:27+00:00",
+ "generated_at": "2026-12-19T18:15:59+00:00",
  "leagues": {
   "l_0275VP": {
    "errors": [],
-   "matches": 431,
+   "matches": 441,
    "name": "Ligue 2",
-   "with_stats": 431
+   "with_stats": 441
   },
   "l_0ALvwF": {
    "errors": [],
-   "matches": 2053,
+   "matches": 2054,
    "name": "Serie A",
-   "with_stats": 897
+   "with_stats": 898
   },
   "l_0ErfuF": {
    "errors": [],
-   "matches": 2061,
+   "matches": 2063,
    "name": "LaLiga",
-   "with_stats": 906
+   "with_stats": 908
   },
   "l_0F4I4F": {
    "errors": [],
@@ -75,7 +75,7 @@
   },
   "l_0uqFK8": {
    "errors": [],
-   "matches": 1400,
+   "matches": 1440,
    "name": "Eliteserien",
    "with_stats": 0
   },
@@ -93,25 +93,25 @@
   },
   "l_1D8Xrl": {
    "errors": [],
-   "matches": 1476,
+   "matches": 1515,
    "name": "Serie A",
-   "with_stats": 890
+   "with_stats": 929
   },
   "l_1Isor4": {
    "errors": [],
-   "matches": 1648,
+   "matches": 1652,
    "name": "Bundesliga",
-   "with_stats": 730
+   "with_stats": 734
   },
   "l_1Kknkl": {
    "errors": [],
-   "matches": 275,
+   "matches": 277,
    "name": "Premier Soccer League",
    "with_stats": 0
   },
   "l_1LMdEO": {
    "errors": [],
-   "matches": 1244,
+   "matches": 1248,
    "name": "Premiership",
    "with_stats": 0
   },
@@ -141,7 +141,7 @@
   },
   "l_1XsMdH": {
    "errors": [],
-   "matches": 1396,
+   "matches": 1440,
    "name": "Allsvenskan",
    "with_stats": 0
   },
@@ -207,9 +207,9 @@
   },
   "l_2EKrnc": {
    "errors": [],
-   "matches": 1130,
+   "matches": 1139,
    "name": "K League 1",
-   "with_stats": 519
+   "with_stats": 528
   },
   "l_2L6d1F": {
    "errors": [],
@@ -219,9 +219,9 @@
   },
   "l_2Mh0jT": {
    "errors": [],
-   "matches": 353,
+   "matches": 376,
    "name": "Premier League",
-   "with_stats": 353
+   "with_stats": 376
   },
   "l_2WZ2tt": {
    "errors": [],
@@ -291,7 +291,7 @@
   },
   "l_3hW1NO": {
    "errors": [],
-   "matches": 334,
+   "matches": 335,
    "name": "Thai League 1",
    "with_stats": 0
   },
@@ -303,9 +303,9 @@
   },
   "l_3kyHLd": {
    "errors": [],
-   "matches": 663,
+   "matches": 665,
    "name": "LaLiga2",
-   "with_stats": 663
+   "with_stats": 665
   },
   "l_3qNjzC": {
    "errors": [],
@@ -339,9 +339,9 @@
   },
   "l_3xwVF2": {
    "errors": [],
-   "matches": 334,
+   "matches": 335,
    "name": "Super League 1",
-   "with_stats": 334
+   "with_stats": 335
   },
   "l_3yVUAO": {
    "errors": [],
@@ -435,9 +435,9 @@
   },
   "l_4WFCIZ": {
    "errors": [],
-   "matches": 2050,
+   "matches": 2054,
    "name": "Premier League",
-   "with_stats": 890
+   "with_stats": 894
   },
   "l_4auCPk": {
    "errors": [],
