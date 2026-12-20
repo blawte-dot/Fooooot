@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-19T23:01:09+00:00",
+ "generated_at": "2026-12-20T03:03:23+00:00",
  "leagues": {
   "l_0275VP": {
    "errors": [],
@@ -63,9 +63,9 @@
   },
   "l_0jy5yE": {
    "errors": [],
-   "matches": 561,
+   "matches": 568,
    "name": "Serie B",
-   "with_stats": 561
+   "with_stats": 568
   },
   "l_0kSJLz": {
    "errors": [],
@@ -159,9 +159,9 @@
   },
   "l_1pQOHK": {
    "errors": [],
-   "matches": 377,
+   "matches": 380,
    "name": "Challenger Pro League",
-   "with_stats": 376
+   "with_stats": 379
   },
   "l_1qpFVw": {
    "errors": [],
@@ -393,9 +393,9 @@
   },
   "l_4DWyTT": {
    "errors": [],
-   "matches": 3041,
+   "matches": 3052,
    "name": "Championship",
-   "with_stats": 1334
+   "with_stats": 1345
   },
   "l_4FPF2L": {
    "errors": [],
@@ -405,9 +405,9 @@
   },
   "l_4H43wr": {
    "errors": [],
-   "matches": 1694,
+   "matches": 1697,
    "name": "Eredivisie",
-   "with_stats": 736
+   "with_stats": 739
   },
   "l_4MPd7x": {
    "errors": [],
