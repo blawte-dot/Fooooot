@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-20T13:01:07+00:00",
+ "generated_at": "2026-12-20T14:29:24+00:00",
  "leagues": {
   "l_0275VP": {
    "errors": [],
@@ -9,9 +9,9 @@
   },
   "l_0ALvwF": {
    "errors": [],
-   "matches": 2056,
+   "matches": 2057,
    "name": "Serie A",
-   "with_stats": 900
+   "with_stats": 901
   },
   "l_0ErfuF": {
    "errors": [],
@@ -165,9 +165,9 @@
   },
   "l_1qpFVw": {
    "errors": [],
-   "matches": 677,
+   "matches": 678,
    "name": "Indian Super League",
-   "with_stats": 306
+   "with_stats": 307
   },
   "l_1rPvVD": {
    "errors": [],
@@ -291,7 +291,7 @@
   },
   "l_3hW1NO": {
    "errors": [],
-   "matches": 337,
+   "matches": 338,
    "name": "Thai League 1",
    "with_stats": 0
   },
@@ -381,7 +381,7 @@
   },
   "l_49KZaB": {
    "errors": [],
-   "matches": 950,
+   "matches": 960,
    "name": "Eerste Divisie",
    "with_stats": 0
   },
@@ -411,9 +411,9 @@
   },
   "l_4MPd7x": {
    "errors": [],
-   "matches": 878,
+   "matches": 879,
    "name": "A-League",
-   "with_stats": 383
+   "with_stats": 384
   },
   "l_4MU9Yh": {
    "errors": [],
