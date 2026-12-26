@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-26T14:56:42+00:00",
+ "generated_at": "2026-12-26T19:09:52+00:00",
  "leagues": {
   "l_0275VP": {
    "errors": [],
@@ -39,13 +39,13 @@
   },
   "l_0aEfof": {
    "errors": [],
-   "matches": 441,
+   "matches": 442,
    "name": "Pro League",
-   "with_stats": 441
+   "with_stats": 442
   },
   "l_0ahLw8": {
    "errors": [],
-   "matches": 2462,
+   "matches": 2474,
    "name": "League One",
    "with_stats": 0
   },
@@ -63,9 +63,9 @@
   },
   "l_0jy5yE": {
    "errors": [],
-   "matches": 570,
+   "matches": 571,
    "name": "Serie B",
-   "with_stats": 570
+   "with_stats": 571
   },
   "l_0kSJLz": {
    "errors": [],
@@ -111,7 +111,7 @@
   },
   "l_1LMdEO": {
    "errors": [],
-   "matches": 1250,
+   "matches": 1254,
    "name": "Premiership",
    "with_stats": 0
   },
@@ -129,7 +129,7 @@
   },
   "l_1W6idJ": {
    "errors": [],
-   "matches": 2466,
+   "matches": 2478,
    "name": "League Two",
    "with_stats": 0
   },
@@ -435,9 +435,9 @@
   },
   "l_4WFCIZ": {
    "errors": [],
-   "matches": 2061,
+   "matches": 2065,
    "name": "Premier League",
-   "with_stats": 901
+   "with_stats": 905
   },
   "l_4auCPk": {
    "errors": [],
