@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-25T15:45:44+00:00",
+ "generated_at": "2026-12-26T13:54:57+00:00",
  "leagues": {
   "l_0275VP": {
    "errors": [],
@@ -291,7 +291,7 @@
   },
   "l_3hW1NO": {
    "errors": [],
-   "matches": 345,
+   "matches": 347,
    "name": "Thai League 1",
    "with_stats": 0
   },
@@ -411,9 +411,9 @@
   },
   "l_4MPd7x": {
    "errors": [],
-   "matches": 880,
+   "matches": 881,
    "name": "A-League",
-   "with_stats": 385
+   "with_stats": 386
   },
   "l_4MU9Yh": {
    "errors": [],
