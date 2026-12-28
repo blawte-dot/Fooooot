@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-28T19:00:19+00:00",
+ "generated_at": "2026-12-28T23:00:54+00:00",
  "leagues": {
   "l_0275VP": {
    "errors": [],
@@ -63,9 +63,9 @@
   },
   "l_0jy5yE": {
    "errors": [],
-   "matches": 579,
+   "matches": 580,
    "name": "Serie B",
-   "with_stats": 579
+   "with_stats": 580
   },
   "l_0kSJLz": {
    "errors": [],
@@ -369,9 +369,9 @@
   },
   "l_46aZMC": {
    "errors": [],
-   "matches": 443,
+   "matches": 448,
    "name": "Premier League",
-   "with_stats": 443
+   "with_stats": 448
   },
   "l_47077Y": {
    "errors": [],
