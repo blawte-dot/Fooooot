@@ -1,5 +1,5 @@
 {
- "generated_at": "2027-01-01T16:47:49+00:00",
+ "generated_at": "2027-01-01T20:53:44+00:00",
  "leagues": {
   "l_0275VP": {
    "errors": [],
@@ -81,7 +81,7 @@
   },
   "l_16Sq13": {
    "errors": [],
-   "matches": 589,
+   "matches": 592,
    "name": "Ligat ha'Al",
    "with_stats": 0
   },
