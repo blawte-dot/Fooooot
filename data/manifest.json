@@ -1,5 +1,5 @@
 {
- "generated_at": "2027-01-02T02:21:31+00:00",
+ "generated_at": "2027-01-02T15:19:52+00:00",
  "leagues": {
   "l_0275VP": {
    "errors": [],
@@ -39,9 +39,9 @@
   },
   "l_0aEfof": {
    "errors": [],
-   "matches": 448,
+   "matches": 450,
    "name": "Pro League",
-   "with_stats": 448
+   "with_stats": 450
   },
   "l_0ahLw8": {
    "errors": [],
@@ -303,9 +303,9 @@
   },
   "l_3kyHLd": {
    "errors": [],
-   "matches": 674,
+   "matches": 675,
    "name": "LaLiga2",
-   "with_stats": 674
+   "with_stats": 675
   },
   "l_3qNjzC": {
    "errors": [],
